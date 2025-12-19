@@ -1,0 +1,25 @@
+
+      .send-button{
+        background-color: rgb(66, 143, 66);
+        color: white;
+        padding: 12px 20px;
+        border: solid;
+        border-radius: 12px;
+        margin-left: 10px;
+       cursor: pointer;
+
+      }
+      .input-box{
+        font-size: 20px;
+    
+        padding: 8px 20px;
+        border: solid;
+        border-radius: 12px;
+        border-width: 1px;
+        border-color:rgb(68, 177, 68) ;
+        flex-grow: 1;
+      }
+      .input-container{
+       display: flex;
+       margin-bottom: 50px;
+      }
